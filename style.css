@@ -1,12 +1,13 @@
-html, body {
+html,
+body {
   height: 100%;
   margin: 0;
-  padding: 0
+  padding: 0;
 }
 #map {
   height: 600px;
   width: 100%;
-  background: none
+  background: none;
 }
 
 @media (max-width: 600px) {
@@ -17,9 +18,9 @@ html, body {
 }
 
 #map {
-  height: calc(100vh-60px)
+  height: calc(100vh-60px);
 }
 
 header p {
-  font-size: 12px
+  font-size: 12px;
 }
